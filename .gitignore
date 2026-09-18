@@ -1,0 +1,19 @@
+# Build & Dependency artifacts
+bin/
+obj/
+/packages/
+
+# SQLite Databases
+*.db
+*.db-wal
+*.db-shm
+
+# IDE & Editor files
+.idea/
+.vscode/
+riderModule.iml
+/_ReSharper.Caches/
+*.user
+
+# OS files
+.DS_Store
